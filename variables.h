@@ -24,4 +24,5 @@ const int CONFIG_WIFI_ADDR = sizeof(ReinicioInfo);
 // Variables globales de estado
 extern bool modoConfiguracion;
 
+
 #endif
